@@ -1,0 +1,15 @@
+name: clustering_analysis
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pandas
+  - numpy
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - scipy
+  - pip
+  - pip:
+    - kmodes
