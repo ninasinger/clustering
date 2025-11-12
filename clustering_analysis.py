@@ -1,8 +1,3 @@
-"""
-Clustering Analysis
-Performs K-Means clustering with evaluation and visualization.
-"""
-
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
@@ -459,9 +454,6 @@ def main():
     results_df.to_csv('clustering_results.csv', index=False)
     print("Saved: clustering_results.csv")
 
-    print("\n" + "="*80)
-    print("ANALYSIS COMPLETE")
-    print("="*80)
 
 
 if __name__ == "__main__":
